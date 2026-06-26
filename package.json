@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@base-ui/react": "latest",
-    "@clerk/nextjs": "^7.3.0",
+    "@clerk/nextjs": "^7.5.9",
     "class-variance-authority": "latest",
     "clsx": "latest",
     "convex": "latest",
@@ -45,8 +45,8 @@
     "husky": "^9.1.7",
     "jsdom": "latest",
     "tailwindcss": "latest",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
     "vitest": "latest"
   }
 }
